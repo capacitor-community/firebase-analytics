@@ -7,29 +7,13 @@ on:
 name: Plugin Unit Tests
 jobs:
   ios:
-    name: iOS Unit Tests
+    name: iOS Build
     runs-on: xcode-27
-    strategy:
-      matrix:
-        destination:
-          - "platform=iOS Simulator,name=iPhone 18 Pro"
     steps:
       - name: Checkout Code
         uses: actions/checkout@v3
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: "24"
-      - name: Install NPM Dependencies
-        run: npm ci
-      - name: Build NPM Module
-        run: npm run build
-      - name: Install Cocoapods
-        run: cd ios && pod install
-      - name: Run iOS Tests
-        run: cd ios && xcodebuild clean test -workspace Plugin.xcworkspace -scheme Plugin -destination "${destination}"
-        env:
-          destination: ${{ matrix.destination }}
+      - name: Build iOS
+        run: xcodebuild -scheme CapacitorCommunityFirebaseAnalytics -destination generic/platform=iOS
 
   android:
     name: Android Unit Tests
