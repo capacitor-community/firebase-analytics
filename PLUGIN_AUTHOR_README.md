@@ -32,7 +32,7 @@ For example, a Google Maps plugin would be published under `@capacitor-community
 
 ### Publishing
 
-Projects should use the `np` package for publishing which will correctly update tags and manage the entire publish process.
+Releases are automated. See [CONTRIBUTING.md](.github/CONTRIBUTING.md#publishing).
 
 ### Changelogs
 
