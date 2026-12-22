@@ -19,9 +19,9 @@
   "author": "Capacitor Community",
   "license": "MIT",
   "devDependencies": {
-    "@capacitor/android": "^8.0.0",
-    "@capacitor/core": "^8.0.0",
-    "@capacitor/ios": "^8.0.0",
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
     "husky": "^4.2.5",
     "np": "^7.6.2",
     "prettier": "^3.4.2",
@@ -32,7 +32,7 @@
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
-    "@capacitor/core": ">=8.0.0"
+    "@capacitor/core": ">=9.0.0"
   },
   "husky": {
     "hooks": {
@@ -42,6 +42,7 @@
   "files": [
     "android/src/main/",
     "android/build.gradle",
+    "android/proguard-rules.pro",
     "dist/",
     "ios/Plugin/",
     "CapacitorCommunityFirebaseAnalytics.podspec",

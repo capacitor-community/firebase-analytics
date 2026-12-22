@@ -8,18 +8,18 @@ name: Plugin Unit Tests
 jobs:
   ios:
     name: iOS Unit Tests
-    runs-on: macos-15
+    runs-on: xcode-27
     strategy:
       matrix:
         destination:
-          - "platform=iOS Simulator,OS=26.1,name=iPhone 17"
+          - "platform=iOS Simulator,name=iPhone 18 Pro"
     steps:
       - name: Checkout Code
         uses: actions/checkout@v3
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "24"
       - name: Install NPM Dependencies
         run: npm ci
       - name: Build NPM Module
@@ -40,7 +40,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "24"
       - name: Setup JDK 21
         uses: actions/setup-java@v4
         with:
